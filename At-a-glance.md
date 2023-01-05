@@ -1,15 +1,3 @@
-# Welcome to FTOutliner
-
-><img height=300 alt="image" src="https://user-images.githubusercontent.com/25481285/210552079-8d059e61-fbb5-4052-99cc-9bce7c7339c9.png">   <img height ="300" alt="image" src="https://user-images.githubusercontent.com/25481285/210552980-e139cd04-e30e-4023-afab-5734589118e2.png">   <img height="300" alt="image" src="https://user-images.githubusercontent.com/25481285/210565868-556a312f-a047-417a-acb5-77c37f262518.png">  
->_**Some of the good stuff:** The Flexible Mode gives you a bird's eyes view of your story, with scenes sized according to their length in the screenplay. Dragging-and-dropping lets you restructure your story in chunks. Notes and Markers can be shown in their respective places, expanded to show their content (notes) or named for quick reference (markers). The index card view is ideal for outlining before — or even after — the writing begins. Everything is clickable for instant navigation. And much can be edited in place right from the outline._
-
-## Introduction
-
-FTOutliner is a free outlining plugin for the equally free screenwriting app [BEAT](https://kapitan.fi/beat/).
-Written by a screenwriter (henceforth referred to as "me", I guess) FTOutliner aims to bridge the gap between what those self-proclaimed "industry standard" apps can be bothered to include, and what would actually be useful to professional screenwriters like you and me.  
-Taste is personal, of course, and your mileage may vary. But for myself, FTOutliner has become a tool I couldn't imagine writing without.
-
-With this wiki, I hope to provide some sort of "manual" for all the features in the plugin.
 
 ## FTOutliner at a glance  
 
