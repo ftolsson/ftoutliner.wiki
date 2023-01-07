@@ -23,3 +23,9 @@ Below, The FTOutliner window shares the screen equally with the actual screenpla
 Below is a screenshot of the Flexible Mode. Note that Page Numbers and Scene Lengths are turned on, showing the length of each scene or starting page for sections. Those can be turned off if you want a cleaner look. 
 >
 ><img height="600" alt="image" src="https://user-images.githubusercontent.com/25481285/210544319-41dbb6c8-7f8a-4475-8de0-2f29387f609c.png">
+
+### And onwards
+
+With that, you pretty much know the fundamentals. From there, everything is stuff to help you navigate your story, analyze it on-the-fly, and edit what you've already written. FTOutliner isn't meant to change the way you write, just hopefully to be there as a help no matter what your creative methods are. 
+
+
