@@ -4,7 +4,7 @@
 Most screenwriting apps have an outline feature of some kind, including BEAT itself.  
 In its simplest form, FTOutliner is almost the exact same thing.
 
->Here's Beat's built-in outline to the left, with FTOutliner in one-column mode to the right:
+>Two screenshots: To the left is Beat's built-in outline. To the right is FTOutliner in one-column mode:
 >
 ><img height="400" alt="image" src="https://user-images.githubusercontent.com/25481285/210536713-04c27383-1ead-4065-8cbd-58c7ecea11e0.png"> <img height="400" alt="image" src="https://user-images.githubusercontent.com/25481285/210537622-bed73861-127e-4fe2-abba-b24ecdb075f3.png"> 
 
