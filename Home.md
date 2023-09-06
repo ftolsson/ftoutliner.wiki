@@ -5,7 +5,7 @@
 ## Introduction
 
 FTOutliner is a free outlining plugin for the equally free screenwriting app [BEAT](https://kapitan.fi/beat/).
-Written by a screenwriter (henceforth referred to as "me", I guess) FTOutliner aims to bridge the gap between what those self-proclaimed "industry standard" apps can be bothered to include, and what would actually be useful to professional screenwriters like you and me.  
-Taste is personal, of course, and your mileage may vary. But for myself, FTOutliner has become a tool I couldn't imagine writing without.
+Written by a screenwriter, it aims to expand on those just-a-list-of-scenes outlines you find in the "industry standard” apps, and give you a set of tools that are actually useful to navigate, edit, and not least create your story.  
+This is the screenplay navigator I always dreamt of — here’s hoping you’ll find it helpful too.
 
 With this wiki, I hope to provide some sort of "manual" for all the features in the plugin.
